@@ -10,7 +10,7 @@ Gitthanks use a simple, but every efficient **Pattern Recognition** Algorithm to
 
 **1. Login gitthanks.com and deposit**
 
-As a sender, you must login [gitthanks.com](http://gitthanks.com) and deposit coins you want to send. Or you will get `not of the members`, `balance insufficient` error.
+As a sender, you must login [gitthanks.com](https://gitthanks.com) and deposit coins you want to send. Or you will get `not of the members`, `balance insufficient` error.
 
 **2. Mention**
 
