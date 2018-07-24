@@ -1,1 +1,2 @@
-Welcome to the gitthanks wiki!
+- [Common Questions](https://github.com/gitthanks/gitthanks/wiki/Common-Questions)
+- [the Bonus Grammar](https://github.com/gitthanks/gitthanks/wiki/the-Bonus-Grammar)
